@@ -12,7 +12,9 @@ Certo: Registo -------- Errado: Registro
 
 Devemos evitar termos brasileiros, para todo o efeito esta é uma tradução em pt-PT e não pt-BR
 #####Frases ou palavras a evitar.   
-> Você Aplicativos Tela   
+> Você  
+Aplicativos  
+Tela   
 
 #####Opção de conteúdo:
 Palavras ou frases preferidas.   
