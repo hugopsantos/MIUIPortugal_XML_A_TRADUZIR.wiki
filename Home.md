@@ -1,5 +1,6 @@
-Bem vindos à wiki MIUIPortugal_XML_A_TRADUZIR!
+![](https://www.miuiportugal.pt/imagens/geral/25.png)  
 
+Bem vindos à wiki MIUIPortugal_XML_A_TRADUZIR!
 
 # Critérios de tradução que deveremos respeitar  
 
