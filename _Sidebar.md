@@ -1,1 +1,0 @@
-![](https://www.miuiportugal.pt/imagens/geral/25.png)
